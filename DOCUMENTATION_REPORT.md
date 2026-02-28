@@ -174,9 +174,9 @@ The system is built on five main components:
 
 The deployment was validated through the following tests:
 
-- Accessed the **Load Balancer DNS URL** in a browser — the Apache landing page was displayed successfully.
-- Refreshed the page multiple times — the hostname changed with each refresh, confirming that the Load Balancer is distributing traffic across different instances.
-- Monitored the **Auto Scaling Group Activity tab** — observed a new instance being launched when the scheduled action triggered.
+- Accessed the **Load Balancer DNS URL** in a browser, the Apache landing page was displayed successfully.
+- Refreshed the page multiple times, the hostname changed with each refresh, confirming that the Load Balancer is distributing traffic across different instances.
+- Monitored the **Auto Scaling Group Activity tab**, observed a new instance being launched when the scheduled action triggered.
 
 This confirms that the auto-scaling EC2 instances working correctly end-to-end with all the configurations.
 
